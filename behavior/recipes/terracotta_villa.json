@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:terracotta_villa_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "M" : {
+        "item" : "minecraft:moss_block"
+      },
+      "Q" : {
+        "item" : "minecraft:mud_bricks"
+      },
+      "S" : {
+        "item" : "minecraft:cyan_terracotta"
+      }
+    },
+    "pattern" : [
+      "MMM",
+      "QDQ",
+      "SSS"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:terracotta_villa"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:cyan_terracotta"
+      },
+      {
+        "item" : "minecraft:moss_block"
+      },
+      {
+        "item" : "minecraft:mud_bricks"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

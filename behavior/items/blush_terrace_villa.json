@@ -1,0 +1,31 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "craftable_house:place_house" : {
+        "structure" : "sanket:blush_terrace_villa"
+      },
+      "minecraft:display_name" : {
+        "value" : "item.sanket:blush_terrace_villa.name"
+      },
+      "minecraft:durability" : {
+        "max_durability" : 10
+      },
+      "minecraft:glint" : true,
+      "minecraft:hand_equipped" : false,
+      "minecraft:hover_text_color" : "light_purple",
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "blush_terrace_villa"
+        }
+      },
+      "minecraft:max_stack_size" : 1
+    },
+    "description" : {
+      "identifier" : "sanket:blush_terrace_villa",
+      "menu_category" : {
+        "category" : "items"
+      }
+    }
+  }
+}

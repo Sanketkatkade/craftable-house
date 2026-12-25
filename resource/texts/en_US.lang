@@ -1,4 +1,14 @@
 item.sanket:house2.name=House2
 item.sanket:house3.name=House3
 item.sanket:house4.name=House4
+item.sanket:ivory_twin_villa.name=Ivory Twin Villa
+item.sanket:blush_terrace_villa.name=Blush Terrace Villa
+item.sanket:lagoon_grand_villa.name=Lagoon Grand Villa
+item.sanket:onyx_villa.name=Onyx Villa
+item.sanket:rustic_estate.name=Rustic Estate
+item.sanket:terracotta_villa.name=Terracotta Villa
+item.sanket:timber_deck_villa.name=Timber Deck Villa
+item.sanket:violet_neon_tower.name=Violet Neon Tower
+item.sanket:lime_sky_towers.name=Lime Sky Towers
+item.sanket:sunset_tower.name=Sunset Tower
 craftable_house.place_failed=The house could not be placed here.

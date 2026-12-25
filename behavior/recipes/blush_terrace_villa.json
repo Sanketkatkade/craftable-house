@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:blush_terrace_villa_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "M" : {
+        "item" : "minecraft:moss_block"
+      },
+      "Q" : {
+        "item" : "minecraft:cherry_planks"
+      },
+      "S" : {
+        "item" : "minecraft:pink_concrete"
+      }
+    },
+    "pattern" : [
+      "MMM",
+      "QDQ",
+      "SSS"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:blush_terrace_villa"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:cherry_planks"
+      },
+      {
+        "item" : "minecraft:moss_block"
+      },
+      {
+        "item" : "minecraft:pink_concrete"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

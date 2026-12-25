@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:onyx_villa_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "M" : {
+        "item" : "minecraft:moss_block"
+      },
+      "Q" : {
+        "item" : "minecraft:blackstone"
+      },
+      "S" : {
+        "item" : "minecraft:gray_wool"
+      }
+    },
+    "pattern" : [
+      "MMM",
+      "QDQ",
+      "SSS"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:onyx_villa"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:blackstone"
+      },
+      {
+        "item" : "minecraft:gray_wool"
+      },
+      {
+        "item" : "minecraft:moss_block"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

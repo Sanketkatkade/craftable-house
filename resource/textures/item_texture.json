@@ -1,8 +1,38 @@
 {
   "resource_pack_name" : "Craftable House",
   "texture_data" : {
+    "blush_terrace_villa" : {
+      "textures" : "textures/items/blush_terrace_villa"
+    },
     "house" : {
       "textures" : "textures/items/house"
+    },
+    "ivory_twin_villa" : {
+      "textures" : "textures/items/ivory_twin_villa"
+    },
+    "lagoon_grand_villa" : {
+      "textures" : "textures/items/lagoon_grand_villa"
+    },
+    "lime_sky_towers" : {
+      "textures" : "textures/items/lime_sky_towers"
+    },
+    "onyx_villa" : {
+      "textures" : "textures/items/onyx_villa"
+    },
+    "rustic_estate" : {
+      "textures" : "textures/items/rustic_estate"
+    },
+    "sunset_tower" : {
+      "textures" : "textures/items/sunset_tower"
+    },
+    "terracotta_villa" : {
+      "textures" : "textures/items/terracotta_villa"
+    },
+    "timber_deck_villa" : {
+      "textures" : "textures/items/timber_deck_villa"
+    },
+    "violet_neon_tower" : {
+      "textures" : "textures/items/violet_neon_tower"
     }
   },
   "texture_name" : "atlas.items"

@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:violet_neon_tower_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "L" : {
+        "item" : "minecraft:sea_lantern"
+      },
+      "P" : {
+        "item" : "minecraft:purple_stained_glass_pane"
+      },
+      "W" : {
+        "item" : "minecraft:deepslate"
+      }
+    },
+    "pattern" : [
+      "PLP",
+      "WDW",
+      "WWW"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:violet_neon_tower"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:deepslate"
+      },
+      {
+        "item" : "minecraft:purple_stained_glass_pane"
+      },
+      {
+        "item" : "minecraft:sea_lantern"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

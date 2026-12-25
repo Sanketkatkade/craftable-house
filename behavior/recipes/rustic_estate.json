@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:rustic_estate_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "M" : {
+        "item" : "minecraft:moss_block"
+      },
+      "Q" : {
+        "item" : "minecraft:acacia_planks"
+      },
+      "S" : {
+        "item" : "minecraft:light_gray_concrete"
+      }
+    },
+    "pattern" : [
+      "MMM",
+      "QDQ",
+      "SSS"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:rustic_estate"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:acacia_planks"
+      },
+      {
+        "item" : "minecraft:light_gray_concrete"
+      },
+      {
+        "item" : "minecraft:moss_block"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

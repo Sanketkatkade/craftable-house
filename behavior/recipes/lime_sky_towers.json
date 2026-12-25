@@ -1,0 +1,48 @@
+{
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:lime_sky_towers_recipe"
+    },
+    "key" : {
+      "D" : {
+        "item" : "minecraft:wooden_door"
+      },
+      "L" : {
+        "item" : "minecraft:sea_lantern"
+      },
+      "P" : {
+        "item" : "minecraft:lime_concrete"
+      },
+      "W" : {
+        "item" : "minecraft:quartz_block"
+      }
+    },
+    "pattern" : [
+      "PLP",
+      "WDW",
+      "WWW"
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:lime_sky_towers"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:lime_concrete"
+      },
+      {
+        "item" : "minecraft:quartz_block"
+      },
+      {
+        "item" : "minecraft:sea_lantern"
+      },
+      {
+        "item" : "minecraft:wooden_door"
+      }
+    ]
+  }
+}

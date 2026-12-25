@@ -1,0 +1,31 @@
+{
+  "format_version" : "1.26.30",
+  "minecraft:item" : {
+    "components" : {
+      "craftable_house:place_house" : {
+        "structure" : "sanket:rustic_estate"
+      },
+      "minecraft:display_name" : {
+        "value" : "item.sanket:rustic_estate.name"
+      },
+      "minecraft:durability" : {
+        "max_durability" : 10
+      },
+      "minecraft:glint" : true,
+      "minecraft:hand_equipped" : false,
+      "minecraft:hover_text_color" : "light_purple",
+      "minecraft:icon" : {
+        "textures" : {
+          "default" : "rustic_estate"
+        }
+      },
+      "minecraft:max_stack_size" : 1
+    },
+    "description" : {
+      "identifier" : "sanket:rustic_estate",
+      "menu_category" : {
+        "category" : "items"
+      }
+    }
+  }
+}
