@@ -1,28 +1,36 @@
 {
-    "format_version": "1.12",
-    "minecraft:recipe_shaped": {
-        "description": {
-            "identifier": "sanket:house3_recipe"
-        },
-        "tags": [
-            "crafting_table"
-        ],
-        "pattern": [
-            " # ",
-            "S#S",
-            " # "
-        ],
-        "key": {
-            "#": {
-                "item": "minecraft:stripped_birch_wood"
-            },
-            "S": {
-                "item": "minecraft:stripped_jungle_wood"
-            }
-        },
-        "result": {
-            "item": "sanket:house3",
-            "count": 1
-        }
-    }
+  "format_version" : "1.21.60",
+  "minecraft:recipe_shaped" : {
+    "description" : {
+      "identifier" : "sanket:house3_recipe"
+    },
+    "key" : {
+      "#" : {
+        "item" : "minecraft:stripped_birch_wood"
+      },
+      "S" : {
+        "item" : "minecraft:stripped_jungle_wood"
+      }
+    },
+    "pattern" : [
+      " # ",
+      "S#S",
+      " # "
+    ],
+    "result" : {
+      "count" : 1,
+      "item" : "sanket:house3"
+    },
+    "tags" : [
+      "crafting_table"
+    ],
+    "unlock" : [
+      {
+        "item" : "minecraft:stripped_birch_wood"
+      },
+      {
+        "item" : "minecraft:stripped_jungle_wood"
+      }
+    ]
+  }
 }
