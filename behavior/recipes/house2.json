@@ -1,0 +1,28 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "sanket:house2_recipe"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            " # ",
+            "SSS",
+            " # "
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:stripped_birch_wood"
+            },
+            "S": {
+                "item": "minecraft:stripped_jungle_wood"
+            }
+        },
+        "result": {
+            "item": "sanket:house2",
+            "count": 1
+        }
+    }
+}

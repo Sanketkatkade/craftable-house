@@ -1,0 +1,28 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "sanket:house4_recipe"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            " # ",
+            "#S#",
+            " # "
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:stripped_jungle_wood"
+            },
+            "S": {
+                "item": "minecraft:stripped_birch_wood"
+            }
+        },
+        "result": {
+            "item": "sanket:house4",
+            "count": 1
+        }
+    }
+}

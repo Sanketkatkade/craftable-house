@@ -1,0 +1,13 @@
+{
+    "format_version": "1.16.0",
+    "minecraft:item": {
+        "description": {
+            "identifier": "sanket:house2"
+        },
+        "components": {
+            "minecraft:icon": "house",
+            "minecraft:render_offsets": "tools",
+            "minecraft:hover_text_color": "light_purple"
+        }
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Craftable House",
+        "description": "This addon adds multiple craftable houses in the game.",
+        "uuid": "90262b66-4183-4160-8f02-a1aa00b9d3f8",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            20,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "6b5bbb13-bad8-4fd8-a6be-8dd7d47f689e",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        },
+        {
+            "description": "scripts",
+            "type": "script",
+            "language": "javascript",
+            "entry": "scripts/index.js",
+            "uuid": "9ab48e14-0944-4922-97e6-5f2394d39039",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ],
+    "capabilities": [
+        "script_eval"
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.0.0"
+        },
+        {
+            "uuid": "411cd364-adf9-44ae-ad19-52cc94605e4a",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}
